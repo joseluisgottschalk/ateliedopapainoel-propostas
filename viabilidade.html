@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ateliê do Papai Noel · Estudo de viabilidade da loja virtual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ec;--card:#fff;--ink:#1f1a16;--muted:#6f665e;--line:#e5ddd2;--acc:#9e1b1b;--grn:#1f6b3a;--warn:#a15c00;--bar:#9e1b1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Inter Tight',system-ui,sans-serif}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+header{padding:50px 0 20px}
+h1{font-size:clamp(32px,4.6vw,54px);line-height:1.04;letter-spacing:-.03em;margin:10px 0 14px}
+h2{font-size:28px;letter-spacing:-.02em;margin:0 0 6px}
+h3{margin:0 0 8px;font-size:18px}
+.k{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.lead{color:var(--muted);max-width:72ch;font-size:17px}
+a{color:var(--acc)}
+section{padding:34px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.verdict{background:var(--ink);color:#fff;border-radius:22px;padding:34px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.verdict .v{font-size:15px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:#f1cf8a;color:var(--ink);padding:14px 18px;border-radius:14px;text-align:center;line-height:1.2}
+.verdict p{margin:6px 0 0;color:#d9d2c8}
+.stat b{display:block;font-size:30px;letter-spacing:-.02em;line-height:1.1}
+.stat span{color:var(--muted);font-size:14px}
+.stat small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin:5px 0}
+.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.neg{color:var(--acc)}.pos{color:var(--grn)}
+.seg{display:inline-flex;background:var(--bg);border-radius:12px;padding:4px;gap:4px}
+.seg button{border:0;background:none;padding:9px 16px;border-radius:9px;font:600 14px 'Inter Tight';cursor:pointer;color:var(--muted)}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.calc{display:grid;grid-template-columns:330px 1fr;gap:18px;align-items:start}
+.inputs{display:grid;gap:12px}
+.inputs label{display:grid;grid-template-columns:1fr 110px;gap:10px;align-items:center;font-size:14px}
+.inputs input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;font:500 14px 'Inter Tight';text-align:right}
+.inputs h4{margin:10px 0 0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:var(--bg);border-radius:14px;padding:14px 16px}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.kpi b{display:block;font-size:24px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.chart{position:relative}
+.chart svg{width:100%;height:auto;display:block}
+.chart .tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;padding:8px 10px;border-radius:8px;transform:translate(-50%,-110%);white-space:nowrap;opacity:0;transition:opacity .12s}
+.lnk{border:0;background:none;color:var(--acc);font:600 13px 'Inter Tight';cursor:pointer;padding:0}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--bg)}
+.pill.r{background:#fbe3e3;color:var(--acc)}.pill.y{background:#fdf0d8;color:var(--warn)}.pill.gr{background:#def3e5;color:var(--grn)}
+.phase{border-left:3px solid var(--acc);padding-left:16px}
+.src{font-size:13.5px;color:var(--muted)}
+.src li{margin:3px 0}
+@media (max-width:900px){.g2,.g3,.g4,.calc,.kpis{grid-template-columns:1fr}.verdict{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="k">Ateliê do Papai Noel · @ateliedopapainoel</span>
+  <h1>Estudo de viabilidade da loja virtual</h1>
+  <p class="lead">Análise feita em 10/12/2026 a partir do perfil público do Instagram, do Linktree da loja e de dados de mercado de e-commerce. Os números de venda são <b>estimativas com premissas declaradas</b> — dá para mudar cada premissa na calculadora abaixo. <a href="./">← Voltar às 3 propostas</a></p>
+</header>
+
+<section class="wrap" style="padding-top:10px">
+  <div class="verdict">
+    <div class="v">Viável<br>com ressalvas</div>
+    <div><h2 style="color:#fff">A loja se paga no primeiro Natal no cenário realista — desde que o site traga tráfego que o Instagram sozinho ainda não traz.</h2>
+    <p>O negócio tem três ativos fortes: loja física num corredor turístico da Serra Gaúcha, produto muito fotogênico e um serviço de locação (árvore a R$ 800) que vende melhor com site do que com post. O ponto fraco é a audiência online pequena (2.070 seguidores, 3 a 9 curtidas por post). Por isso a recomendação é lançar em <b>duas fases</b>: Páscoa 2027 com catálogo + orçamento, e loja completa antes do Natal 2027.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <span class="k">1 · Diagnóstico do perfil</span>
+  <h2>O que o Instagram mostra hoje</h2>
+  <div class="g4" style="margin-top:18px">
+    <div class="card stat"><b>2.070</b><span>seguidores</span><small>seguindo 1.775 — base ainda pequena</small></div>
+    <div class="card stat"><b>3 a 9</b><span>curtidas por post (dez/2026)</span><small>≈ 0,1–0,4% de engajamento</small></div>
+    <div class="card stat"><b>R$ 800</b><span>locação de árvore completa</span><small>post de 07/12/2026</small></div>
+    <div class="card stat"><b>R$ 120</b><span>quebra-nozes</span><small>post de 01/12/2026</small></div>
+  </div>
+  <div class="g2" style="margin-top:18px">
+    <div class="card"><h3>Pontos fortes</h3><ul>
+      <li>Loja física no km 19 da RS 235, em Nova Petrópolis — rota de turistas para Gramado e Canela.</li>
+      <li>Mix com duas temporadas (Natal e Páscoa) e linha farmhouse que vende o ano todo.</li>
+      <li>Serviços de alto valor: <b>locação de árvores</b> e <b>cenários para empresas</b> (projeto, montagem e recolhimento).</li>
+      <li>Fotos de produto bem produzidas (guirlandas, laços, placas) — prontas para vitrine.</li>
+      <li>Destaques já organizados por tema (Baratinhos, Árvores 2026, Marrom, Páscoa, Guirlanda…) — viram categorias.</li>
+    </ul></div>
+    <div class="card"><h3>Pontos de atenção</h3><ul>
+      <li>Alcance orgânico baixo: o site não vai receber tráfego só “do link da bio”.</li>
+      <li>Preço não aparece na maioria dos posts (“sob consulta”) — isso trava a compra on-line.</li>
+      <li>Venda hoje depende de WhatsApp manual: não há carrinho, frete calculado nem pagamento.</li>
+      <li>Fotos de temporada concentradas em out–dez; o restante do ano precisa de conteúdo.</li>
+      <li>Itens grandes e frágeis (árvores, personagens) encarecem e complicam o envio.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <span class="k">2 · Mercado</span>
+  <h2>Onde a loja virtual encaixa</h2>
+  <div class="g3" style="margin-top:18px">
+    <div class="card stat"><b>≈ 800 mil</b><span>visitantes por ano em Nova Petrópolis</span><small>número de imprensa, sem fonte oficial; Gramado registrou 7,9 mi em 2025</small></div>
+    <div class="card stat"><b>R$ 449</b><span>ticket médio de Casa &amp; Jardim</span><small>Nuvemshop, 2026 — segmento cresceu 33%; ticket geral caiu para R$ 269</small></div>
+    <div class="card stat"><b>1,5–2,5%</b><span>conversão típica em casa e decoração</span><small>benchmark de mercado; loja nova costuma começar abaixo disso</small></div>
+  </div>
+  <div class="card" style="margin-top:18px"><h3>Leitura</h3>
+    <p class="muted" style="margin:0">O grande público do ateliê <b>passa pela loja física</b> e vai embora. A loja virtual tem dois papéis: (1) <b>recompra à distância</b> do turista que conheceu o chalé — com QR code no balcão e na sacola; (2) <b>captação local</b> pelo Google (“locação de árvore de Natal Serra Gaúcha”, “decoração de Natal Nova Petrópolis”), onde a concorrência é pequena. Concorrer em preço com Mercado Livre e Shopee em enfeite genérico não é o caminho: o diferencial está nas peças do ateliê (guirlandas, laços, placas) e nos serviços.</p>
+  </div>
+</section>
+
+<section class="wrap" id="calc">
+  <span class="k">3 · Projeção financeira do 1º ano</span>
+  <h2>Calculadora de viabilidade</h2>
+  <p class="muted" style="margin:0 0 16px">Escolha um cenário ou altere qualquer premissa. Considera 12 meses a partir do lançamento, com a sazonalidade típica de decoração de Natal e Páscoa.</p>
+  <div class="seg" id="seg"><button data-s="p">Pessimista</button><button data-s="r" class="on">Realista</button><button data-s="o">Otimista</button></div>
+  <div class="calc" style="margin-top:16px">
+    <div class="card inputs" id="inp">
+      <h4 style="margin-top:0">Tráfego e vendas</h4>
+      <label>Visitas no site por ano<input id="vis" type="number" step="500"></label>
+      <label>Conversão (%)<input id="conv" type="number" step="0.1"></label>
+      <label>Ticket médio (R$)<input id="tick" type="number" step="10"></label>
+      <label>Margem bruta dos produtos (%)<input id="marg" type="number" step="1"></label>
+      <h4>Custos variáveis</h4>
+      <label>Taxa de pagamento (%)<input id="taxa" type="number" step="0.1"></label>
+      <label>Embalagem por pedido (R$)<input id="emb" type="number" step="1"></label>
+      <label>Frete subsidiado por pedido (R$)<input id="fre" type="number" step="1"></label>
+      <h4>Custos fixos</h4>
+      <label>Mídia paga no ano (R$)<input id="mid" type="number" step="500"></label>
+      <label>Plataforma por mês (R$)<input id="plat" type="number" step="1"></label>
+      <label>Domínio por ano (R$)<input id="dom" type="number" step="10"></label>
+      <label>Implantação do site (R$)<input id="imp" type="number" step="100"></label>
+      <h4>Serviços que o site capta</h4>
+      <label>Locações de árvore (un.)<input id="loc" type="number" step="1"></label>
+      <label>Cenários comerciais (un.)<input id="cen" type="number" step="1"></label>
+      <label>Valor médio de um cenário (R$)<input id="cenv" type="number" step="500"></label>
+    </div>
+    <div>
+      <div class="kpis">
+        <div class="kpi"><span>Pedidos na loja</span><b id="kPed">–</b></div>
+        <div class="kpi"><span>Faturamento total</span><b id="kFat">–</b></div>
+        <div class="kpi"><span>Resultado no 1º ano</span><b id="kRes">–</b></div>
+        <div class="kpi"><span>A implantação se paga</span><b id="kPay">–</b></div>
+      </div>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h3 id="cTitle">Faturamento mensal estimado da loja on-line</h3><button class="lnk" id="tgl">Ver como tabela</button></div>
+        <div class="chart" id="chart"><svg id="svg" viewBox="0 0 760 280" role="img" aria-label="Gráfico de barras do faturamento mensal estimado"></svg><div class="tip" id="tip"></div></div>
+        <div id="tbl" hidden></div>
+        <p class="src" style="margin:8px 0 0">Estimativa, não histórico: visitas distribuídas pela sazonalidade (nov = 27% do ano, dez = 23%, out = 15%, mar = 9%). Não inclui locações e cenários.</p>
+      </div>
+      <div class="card" style="margin-top:16px"><h3>Demonstrativo do 1º ano</h3><table id="dre"></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <span class="k">4 · Plataforma</span>
+  <h2>Como construir</h2>
+  <div class="card" style="margin-top:16px;overflow:auto"><table>
+    <tr><th>Caminho</th><th>Custo mensal</th><th>Prós</th><th>Contras</th></tr>
+    <tr><td><b>Nuvemshop</b> (plano Essencial ou Impulso) com tema personalizado</td><td>R$ 69 a R$ 164 · sem tarifa por venda com Nuvem Pago</td><td>Checkout, Pix, cartão, frete e estoque prontos; o ateliê administra sozinho.</td><td>Layout preso ao tema; simulador de locação e cenários precisa de app ou página à parte.</td></tr>
+    <tr><td><b>Site próprio</b> (como o da Roloff) + pagamento via Mercado Pago/Pagar.me</td><td>Hospedagem baixa; taxas do gateway</td><td>Layout 100% fiel à proposta; simulador, locação e painel sob medida.</td><td>Mais tempo de implantação; manutenção técnica fica com vocês.</td></tr>
+    <tr><td><b>Catálogo + WhatsApp</b> (fase 1)</td><td>Quase zero</td><td>Sobe rápido para a Páscoa; mostra preços e organiza o atendimento.</td><td>Sem pagamento on-line: a conversão depende de resposta rápida no WhatsApp.</td></tr>
+  </table></div>
+  <div class="card" style="margin-top:16px"><h3>Painel administrativo (em qualquer caminho)</h3>
+    <p class="muted" style="margin:0 0 8px">Login com usuário e senha e quatro níveis de acesso: novos cadastros entram como Usuário e só o Administrador muda níveis e redefine senhas.</p>
+    <table><tr><th>Nível</th><th>No Ateliê do Papai Noel</th></tr>
+    <tr><td>Administrador</td><td>Tudo, mais o painel de usuários (níveis, senhas, ativar/desativar).</td></tr>
+    <tr><td>Gerente</td><td>Produtos, preços, temporada (Natal/Páscoa), pedidos, locações e relatórios.</td></tr>
+    <tr><td>Líder</td><td>Agenda de entregas, montagens e recolhimentos da equipe; pedidos do dia.</td></tr>
+    <tr><td>Usuário</td><td>Cliente: seus pedidos, reservas de locação e dados de entrega.</td></tr></table>
+  </div>
+</section>
+
+<section class="wrap">
+  <span class="k">5 · Riscos</span>
+  <h2>O que pode dar errado e como evitar</h2>
+  <div class="card" style="margin-top:16px;overflow:auto"><table>
+    <tr><th>Risco</th><th>Nível</th><th>Mitigação</th></tr>
+    <tr><td>Pouco tráfego (audiência pequena)</td><td><span class="pill r">Alto</span></td><td>Google Meu Negócio e SEO local, anúncios só na temporada, QR code na loja física, link de produto em cada post e story.</td></tr>
+    <tr><td>Sazonalidade forte (≈ 65% em out–dez)</td><td><span class="pill y">Médio</span></td><td>Vitrine que troca entre Natal, Páscoa e farmhouse; pré-venda e reservas de locação a partir de setembro.</td></tr>
+    <tr><td>Frete de itens grandes e frágeis</td><td><span class="pill y">Médio</span></td><td>Árvores e personagens grandes só para retirada ou entrega regional; envio nacional para peças de até ~5 kg com embalagem padrão.</td></tr>
+    <tr><td>Estoque de peça única esgotar sem aviso</td><td><span class="pill y">Médio</span></td><td>Estoque no painel com baixa automática da loja física e do site.</td></tr>
+    <tr><td>Tempo da equipe para cadastrar e fotografar</td><td><span class="pill y">Médio</span></td><td>Começar com 30–40 itens campeões; reaproveitar as fotos do Instagram, tratadas.</td></tr>
+    <tr><td>Obrigações legais</td><td><span class="pill gr">Baixo</span></td><td>CNPJ e nota fiscal, política de troca (direito de arrependimento de 7 dias do CDC) e aviso de privacidade (LGPD).</td></tr>
+  </table></div>
+</section>
+
+<section class="wrap">
+  <span class="k">6 · Recomendação</span>
+  <h2>Plano em duas fases</h2>
+  <div class="g2" style="margin-top:16px">
+    <div class="card phase"><h3>Fase 1 · jan–fev/2027 · antes da Páscoa (28/03/2027)</h3><ul>
+      <li>Site com o visual escolhido, catálogo com preço e botão “comprar pelo WhatsApp”.</li>
+      <li>Página de locação de árvores e cenários com simulador e pedido de orçamento.</li>
+      <li>Vitrine de Páscoa, Google Meu Negócio e QR code na loja.</li>
+      <li>Medir: visitas, cliques no WhatsApp, orçamentos pedidos.</li>
+    </ul></div>
+    <div class="card phase" style="border-color:var(--grn)"><h3>Fase 2 · jul–ago/2027 · antes do Natal 2027</h3><ul>
+      <li>Checkout completo: Pix, cartão, cálculo de frete e retirada no chalé.</li>
+      <li>Reserva paga de locação (sinal) com agenda de montagem no painel.</li>
+      <li>Campanha de pré-venda a partir de setembro e mídia paga em out–dez.</li>
+      <li>Meta: o cenário realista desta página.</li>
+    </ul></div>
+  </div>
+  <p class="muted" style="margin-top:16px">Natal 2026 já está na reta final (faltam 15 dias): lançar a loja agora não captaria a temporada. O melhor uso deste mês é fotografar o acervo, registrar preços e reunir contatos de clientes para a Páscoa.</p>
+</section>
+
+<section class="wrap" style="padding-bottom:70px">
+  <span class="k">Fontes</span>
+  <ul class="src">
+    <li>Perfil público <a href="https://www.instagram.com/ateliedopapainoel/">instagram.com/ateliedopapainoel</a> e <a href="https://linktr.ee/ateliedopapainoel">linktr.ee/ateliedopapainoel</a> (consultados em 10/12/2026).</li>
+    <li>Nuvemshop — <a href="https://www.nuvemshop.com.br/planos-e-precos">planos e preços</a> e <a href="https://atendimento.nuvemshop.com.br/pt_BR/tarifa-por-venda/o-que-sao-as-tarifas-por-venda-da-nuvemshop">tarifa por venda</a>.</li>
+    <li>Central do Varejo — <a href="https://centraldovarejo.com.br/moda-lidera-e-commerce-mas-casa-jardim-cresce-33-e-ticket-medio-cai-54/">Casa &amp; Jardim cresce 33%, ticket médio</a> (dados Nuvemshop 2026).</li>
+    <li><a href="https://babitonhela.com/blog/taxa-conversao-ecommerce/">Taxa de conversão em e-commerce</a> (benchmark casa e decoração) · <a href="https://pt.wix.com/blog/estatisticas-de-ecommerce">estatísticas de e-commerce (Wix)</a>.</li>
+    <li>Correio Braziliense — <a href="https://www.correiobraziliense.com.br/cbradar/o-pinheiro-de-1-000-anos-e-o-charme-alemao-transformaram-essa-cidade-da-serra-gaucha-em-um-destino-inesquecivel/">Nova Petrópolis, ~800 mil visitantes/ano</a> · Brasilturis — <a href="https://brasilturis.com.br/2025/10/31/turismo-de-gramado-cresce-26-e-natal-luz-deve-atrair-28-milhoes-de-visitantes/">turismo em Gramado</a>.</li>
+    <li>Diário do Comércio — <a href="https://diariodocomercio.com.br/economia/mercado-decoracao-natal/">lojas de decoração natalina apostam em locação</a>.</li>
+  </ul>
+</section>
+
+<script>
+const S={
+ p:{vis:7000,conv:0.8,tick:180,marg:50,taxa:3.5,emb:12,fre:8,mid:3000,plat:69,dom:40,imp:3500,loc:3,cen:0,cenv:4000},
+ r:{vis:14000,conv:1.2,tick:220,marg:50,taxa:3.5,emb:12,fre:8,mid:4000,plat:69,dom:40,imp:3500,loc:8,cen:2,cenv:4000},
+ o:{vis:24000,conv:1.8,tick:260,marg:50,taxa:3.5,emb:12,fre:8,mid:6000,plat:69,dom:40,imp:3500,loc:15,cen:4,cenv:4000}};
+const NOMES={p:'pessimista',r:'realista',o:'otimista'};
+const SAZ=[2,5,9,3,2,2,2,3,7,15,27,23];
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const LOC_VAL=800, LOC_MARG=.7, CEN_MARG=.55;
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const num=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:0});
+const ids=Object.keys(S.r);let cur='r';
+function setS(s){cur=s;ids.forEach(k=>document.getElementById(k).value=S[s][k]);document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.s===s));calc()}
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>setS(b.dataset.s));
+ids.forEach(k=>document.getElementById(k).addEventListener('input',()=>{cur=null;document.querySelectorAll('#seg button').forEach(b=>b.classList.remove('on'));calc()}));
+function calc(){
+ const v={};ids.forEach(k=>v[k]=parseFloat(document.getElementById(k).value)||0);
+ const ped=v.vis*v.conv/100, rec=ped*v.tick, mb=rec*v.marg/100;
+ const taxas=rec*v.taxa/100, emb=ped*v.emb, fre=ped*v.fre, plat=v.plat*12;
+ const lojaRes=mb-taxas-emb-fre-v.mid-plat-v.dom;
+ const locRec=v.loc*LOC_VAL, cenRec=v.cen*v.cenv, servMarg=locRec*LOC_MARG+cenRec*CEN_MARG;
+ const contrib=lojaRes+servMarg, res=contrib-v.imp;
+ kPed.textContent=num(ped);kFat.textContent=brl(rec+locRec+cenRec);
+ kRes.textContent=brl(res);kRes.className=res<0?'neg':'pos';
+ kPay.textContent=contrib<=0?'não se paga':(v.imp<=contrib?'no 1º ano':'em ≈ '+(v.imp/contrib).toFixed(1).replace('.',',')+' anos');
+ const L=[['Vendas da loja on-line',rec],['(−) custo das mercadorias',-(rec-mb)],['(−) taxas de pagamento',-taxas],['(−) embalagens',-emb],['(−) frete subsidiado',-fre],['(−) mídia paga',-v.mid],['(−) plataforma + domínio',-(plat+v.dom)],['= Resultado da loja on-line',lojaRes,1],['Locações de árvore captadas pelo site',locRec],['Cenários comerciais captados pelo site',cenRec],['(−) custos dos serviços (montagem, transporte, desgaste)',-(locRec+cenRec-servMarg)],['= Contribuição total no ano',contrib,1],['(−) implantação do site (uma vez)',-v.imp],['= Resultado do 1º ano',res,2]];
+ dre.innerHTML='<tr><th>Linha</th><th class="n">Valor</th></tr>'+L.map(([t,x,s])=>`<tr class="${s==2?'tot':''}"><td>${s?'<b>'+t+'</b>':t}</td><td class="n ${x<0?'neg':''}">${s?'<b>'+brl(x)+'</b>':brl(x)}</td></tr>`).join('');
+ const mon=SAZ.map(p=>rec*p/100);
+ cTitle.textContent='Faturamento mensal estimado da loja on-line'+(cur?' — cenário '+NOMES[cur]:' — premissas editadas');
+ draw(mon);
+ tbl.innerHTML='<table><tr><th>Mês</th><th class="n">Faturamento</th><th class="n">Pedidos</th></tr>'+mon.map((x,i)=>`<tr><td>${MES[i]}</td><td class="n">${brl(x)}</td><td class="n">${num(ped*SAZ[i]/100)}</td></tr>`).join('')+'</table>';
+}
+function nice(m){const p=Math.pow(10,Math.floor(Math.log10(m||1)));const f=m/p;return [1,1.2,1.5,2,2.5,3,4,5,6,8,10].find(c=>c>=f)*p}
+function draw(d){
+ const W=760,H=280,L=64,R=10,T=16,B=30,iw=W-L-R,ih=H-T-B;const mx=nice(Math.max(...d)*1.05);
+ const bw=iw/12;let s='';
+ for(let i=0;i<=4;i++){const y=T+ih-ih*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#ece6dd" stroke-width="1"/><text x="${L-8}" y="${y+4}" text-anchor="end" font-size="11" fill="#6f665e">${brl(mx*i/4)}</text>`}
+ d.forEach((v,i)=>{const h=Math.max(0,ih*v/mx),x=L+i*bw+bw*.18,w=bw*.64,y=T+ih-h;const r=Math.min(4,h/2);
+  s+=`<path d="M${x},${T+ih} V${y+r} Q${x},${y} ${x+r},${y} H${x+w-r} Q${x+w},${y} ${x+w},${y+r} V${T+ih} Z" fill="var(--bar)"/>`;
+  s+=`<rect class="hit" data-i="${i}" x="${L+i*bw}" y="${T}" width="${bw}" height="${ih}" fill="transparent"/>`;
+  s+=`<text x="${L+i*bw+bw/2}" y="${H-10}" text-anchor="middle" font-size="12" fill="#6f665e">${MES[i]}</text>`;
+  if(i===10)s+=`<text x="${x+w/2}" y="${y-6}" text-anchor="middle" font-size="12" font-weight="600" fill="#1f1a16">${brl(v)}</text>`});
+ svg.innerHTML=s;
+ svg.querySelectorAll('.hit').forEach(r=>{r.onmouseenter=()=>{const i=+r.dataset.i,box=svg.getBoundingClientRect(),k=box.width/W;tip.innerHTML=`<b>${MES[i]}</b> · ${brl(d[i])}`;tip.style.left=((L+i*bw+bw/2)*k)+'px';tip.style.top=((T+ih-ih*d[i]/mx)*k)+'px';tip.style.opacity=1};r.onmouseleave=()=>tip.style.opacity=0});
+}
+tgl.onclick=()=>{const t=tbl.hidden;tbl.hidden=!t;chart.hidden=t;tgl.textContent=t?'Ver como gráfico':'Ver como tabela'};
+setS('r');
+</script>
+</body>
+</html>

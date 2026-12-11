@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ateliê do Papai Noel · Proposta C — Cenários</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1a14;--bg2:#13241b;--card:#182c21;--gold:#c9a45c;--gold2:#e3c789;--cream:#f2ead9;--muted:#a9b3a6;--line:rgba(201,164,92,.22);--red:#a3262a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.65 Manrope,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.cg{font-family:'Cormorant Garamond',serif;font-weight:500}
+.k{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600}
+header{position:absolute;top:0;left:0;right:0;z-index:20}
+header .wrap{display:flex;align-items:center;height:90px;gap:36px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1;letter-spacing:.02em}
+.logo small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.34em;color:var(--gold);margin-top:6px}
+nav{display:flex;gap:28px;margin-left:auto;font-size:14px;font-weight:500}
+nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:2px;background:var(--gold);color:#16120a;font-weight:700;font-size:14px;letter-spacing:.04em;border:0;cursor:pointer}
+.btn:hover{background:var(--gold2)}
+.btn.o{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px var(--gold)}
+.hero{position:relative;height:760px;display:grid;align-items:center;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.04);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,20,.95) 0%,rgba(14,26,20,.7) 38%,rgba(14,26,20,.1) 75%),linear-gradient(0deg,var(--bg),transparent 30%)}
+.hero .wrap{position:relative;z-index:1;padding-top:90px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6.4vw,92px);line-height:.96;margin:18px 0 22px;max-width:11ch}
+.hero h1 em{color:var(--gold2)}
+.hero p{max-width:44ch;color:#d6d0c0;font-size:18px;margin:0 0 34px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:flex;gap:50px;margin-top:50px}
+.stats b{display:block;font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--gold2);line-height:1;font-weight:500}
+.stats span{font-size:13px;color:var(--muted)}
+section{padding:100px 0}
+.st{max-width:720px;margin-bottom:50px}
+.st h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:56px;line-height:1;margin:14px 0 14px}
+.st p{color:var(--muted);margin:0}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sv{background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.sv .ph{aspect-ratio:4/3;overflow:hidden}
+.sv .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sv:hover .ph img{transform:scale(1.06)}
+.sv .bd{padding:28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sv h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;margin:0;line-height:1.05}
+.sv p{color:var(--muted);margin:0;font-size:15px}
+.sv .pr{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.sv .pr b{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold2);font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.steps div{padding:30px 26px 0 0}
+.steps i{font-style:normal;font-family:'Cormorant Garamond',serif;font-size:60px;color:var(--gold);line-height:1}
+.steps h4{margin:10px 0 6px;font-size:17px}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+.sim{background:var(--bg2)}
+.sim .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.form{background:var(--card);border:1px solid var(--line);padding:36px;display:grid;gap:22px}
+.form label{display:grid;gap:8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts button{background:transparent;color:var(--cream);border:1px solid var(--line);padding:10px 16px;font:500 14px Manrope;cursor:pointer;border-radius:2px}
+.opts button.on{background:var(--gold);color:#16120a;border-color:var(--gold)}
+.form input[type=range]{accent-color:var(--gold);width:100%}
+.form label.chk{display:flex;gap:10px;align-items:center;text-transform:none!important;letter-spacing:0!important;color:var(--cream)!important;font-size:15px!important}
+.chk input{accent-color:var(--gold);width:18px;height:18px}
+.res{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;align-items:end}
+.res b{font-family:'Cormorant Garamond',serif;font-size:52px;color:var(--gold2);font-weight:500;line-height:1}
+.res small{display:block;color:var(--muted);font-size:13px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.gal img{width:100%;height:100%;object-fit:cover;filter:saturate(.95)}
+.gal .t{grid-row:span 2}
+.gal .w{grid-column:span 2}
+.shop{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pd .ph{aspect-ratio:3/4;overflow:hidden;background:var(--card)}
+.pd img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pd:hover img{transform:scale(1.05)}
+.pd h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:24px;margin:14px 0 2px;line-height:1.1}
+.pd span{color:var(--gold2)}
+.pd button{margin-top:10px;width:100%;background:transparent;color:var(--cream);border:1px solid var(--line);padding:11px;font:600 13px Manrope;letter-spacing:.06em;cursor:pointer}
+.pd button:hover{background:var(--gold);color:#16120a}
+.quote{text-align:center;padding:90px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:40px;line-height:1.2;max-width:26ch;margin:0 auto 18px}
+footer{padding:70px 0 40px;font-size:14px;color:var(--muted)}
+footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+footer h4{color:var(--cream);margin:0 0 12px;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500}
+footer a{display:block;margin:5px 0}
+.wa{position:fixed;right:24px;bottom:24px;background:#25d366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:30;font-size:14px}
+@media (max-width:900px){nav{display:none}.svc,.shop{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.sim .wrap{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.stats{gap:24px}footer .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">Ateliê do Papai Noel<small>CENÁRIOS · LOCAÇÃO · LOJA</small></a>
+  <nav><a href="#servicos">Serviços</a><a href="#orcamento">Orçamento</a><a href="#portfolio">Portfólio</a><a href="#loja">Loja</a><a href="#contato">Contato</a></nav>
+  <a class="btn o" href="#orcamento">Solicitar proposta</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <img src="../img/quebra-nozes.jpg" alt="Quebra-nozes na loja do ateliê" style="object-position:50% 30%">
+  <div class="wrap">
+    <span class="k">Projeto · Locação · Montagem</span>
+    <h1>Cenários de Natal que <em>encantam</em> clientes</h1>
+    <p>Desenvolvemos cenários natalinos para empresas, espaços de eventos, lojas e casas. Você encanta — nós planejamos, montamos, recolhemos e guardamos as peças.</p>
+    <div class="row"><a class="btn" href="#orcamento">Simular meu cenário</a><a class="btn o" href="#loja">Comprar peças avulsas</a></div>
+    <div class="stats"><div><b>R$ 800</b><span>árvore completa por temporada</span></div><div><b>0</b><span>caixas para você guardar</span></div><div><b>Serra</b><span>Gaúcha · atendemos a região</span></div></div>
+  </div>
+</section>
+
+<section id="servicos"><div class="wrap">
+  <div class="st"><span class="k">O que fazemos</span><h2>Três formas de ter um Natal assinado</h2><p>A locação resolve o maior problema de quem decora: o custo da peça e o espaço para guardá-la o resto do ano.</p></div>
+  <div class="svc">
+    <article class="sv"><div class="ph"><img src="../img/arvore-locacao.jpg" alt="" style="object-position:50% 35%"></div><div class="bd"><span class="k">Para casas e escritórios</span><h3>Locação de árvores</h3><p>Árvore completa e decorada, entregue e montada no seu espaço. Também disponível para compra.</p><div class="pr"><span>a partir de</span><b>R$ 800</b></div></div></article>
+    <article class="sv"><div class="ph"><img src="../img/cenario.jpg" alt=""></div><div class="bd"><span class="k">Para empresas e eventos</span><h3>Cenários comerciais</h3><p>Projeto, locação de peças, montagem e desmontagem para lojas, hotéis, restaurantes e espaços de eventos.</p><div class="pr"><span>projeto sob medida</span><b>Orçamento</b></div></div></article>
+    <article class="sv"><div class="ph"><img src="../img/elfos.jpg" alt="" style="object-position:50% 30%"></div><div class="bd"><span class="k">Para quem quer ter</span><h3>Loja do ateliê</h3><p>Guirlandas feitas no ateliê, quebra-nozes, personagens e peças farmhouse, com entrega ou retirada.</p><div class="pr"><span>peças a partir de</span><b>R$ 120</b></div></div></article>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="steps">
+    <div><i>01</i><h4>Conversa</h4><p>Entendemos o espaço, o público e o estilo da marca.</p></div>
+    <div><i>02</i><h4>Projeto</h4><p>Proposta visual com peças, árvores e iluminação.</p></div>
+    <div><i>03</i><h4>Montagem</h4><p>Nossa equipe entrega e monta tudo antes da data.</p></div>
+    <div><i>04</i><h4>Recolhimento</h4><p>Depois das festas desmontamos e guardamos as peças.</p></div>
+  </div>
+</div></section>
+
+<section class="sim" id="orcamento"><div class="wrap">
+  <div><span class="k">Simulador</span><h2 class="cg" style="font-size:56px;line-height:1;margin:14px 0">Quanto custa o meu cenário?</h2><p style="color:var(--muted)">Uma estimativa em segundos. A proposta final vem do ateliê pelo WhatsApp, com fotos e o projeto do seu espaço.</p><img src="../img/renas-arvore.jpg" alt="" style="margin-top:30px;aspect-ratio:4/3;object-fit:cover;width:100%"></div>
+  <div class="form">
+    <label>Tipo de espaço<div class="opts" data-g="t"><button class="on" data-v="1">Casa</button><button data-v="1.3">Loja / escritório</button><button data-v="1.6">Hotel / evento</button></div></label>
+    <label>Árvores completas: <b id="na" style="color:var(--cream)">1</b><input type="range" min="0" max="6" value="1" id="ar"></label>
+    <label>Peças de cenário (personagens, renas, guirlandas): <b id="np" style="color:var(--cream)">4</b><input type="range" min="0" max="30" value="4" id="pc"></label>
+    <label class="chk"><input type="checkbox" id="mt" checked> Montagem e desmontagem pela equipe</label>
+    <label class="chk"><input type="checkbox" id="pj"> Projeto visual personalizado</label>
+    <div class="res"><div><small>Estimativa para a temporada</small><b id="tot">R$ 0</b></div><a class="btn" id="wa" href="#">Enviar pelo WhatsApp</a></div>
+    <small style="color:var(--muted)">Valores de demonstração — a tabela real é definida pelo ateliê no painel.</small>
+  </div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+  <div class="st"><span class="k">Portfólio</span><h2>Ambientes que já ganharam vida</h2></div>
+  <div class="gal">
+    <img class="t" src="../img/arvore-locacao-2.jpg" alt=""><img class="w" src="../img/cenario.jpg" alt=""><img src="../img/guirlanda-m.jpg" alt=""><img src="../img/quebra-nozes-m.jpg" alt="" style="object-position:50% 20%"><img class="w" src="../img/renas-largo.jpg" alt="">
+  </div>
+</div></section>
+
+<section class="quote"><div class="wrap"><p>“Encante seus clientes sem se preocupar com o armazenamento das peças.”</p><span class="k">Ateliê do Papai Noel</span></div></section>
+
+<section id="loja"><div class="wrap">
+  <div class="st" style="display:flex;justify-content:space-between;align-items:end;max-width:none"><div><span class="k">Loja do ateliê</span><h2>Peças para levar para casa</h2></div><a class="btn o" href="#">Ver loja completa</a></div>
+  <div class="shop">
+    <div class="pd"><div class="ph"><img src="../img/quebra-nozes-m.jpg" alt=""></div><h4>Quebra-nozes clássico</h4><span>R$ 120,00</span><button>Adicionar</button></div>
+    <div class="pd"><div class="ph"><img src="../img/guirlanda-m.jpg" alt=""></div><h4>Guirlanda clássica 90 cm</h4><span>R$ 389,00</span><button>Adicionar</button></div>
+    <div class="pd"><div class="ph"><img src="../img/laco-ursinho-m.jpg" alt=""></div><h4>Laço de porta com ursinho</h4><span>R$ 149,00</span><button>Adicionar</button></div>
+    <div class="pd"><div class="ph"><img src="../img/placa-feliz-natal-m.jpg" alt=""></div><h4>Placa Feliz Natal iluminada</h4><span>R$ 139,00</span><button>Adicionar</button></div>
+  </div>
+</div></section>
+
+<footer id="contato"><div class="wrap">
+  <div><a class="logo" href="#">Ateliê do Papai Noel<small>NOVA PETRÓPOLIS · SERRA GAÚCHA</small></a><p style="margin-top:18px">RS 235, km 19, nº 1225 · Linha Araripe<br>Nova Petrópolis/RS</p></div>
+  <div><h4>Fale com o ateliê</h4><a href="#">WhatsApp (54) 99188-8307</a><a href="#">Instagram @ateliedopapainoel</a><a href="#">TikTok · Pinterest</a></div>
+  <div><h4>Temporadas</h4><a href="#">Natal 2026</a><a href="#">Páscoa 2027</a><a href="#">Área do cliente</a></div>
+</div><div class="wrap" style="display:block;margin-top:40px;border-top:1px solid var(--line);padding-top:20px">© 2026 Ateliê do Papai Noel · Proposta C · Cenários</div></footer>
+<a class="wa" href="#">💬 WhatsApp</a>
+<script>
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+let mult=1;
+document.querySelectorAll('.opts button').forEach(b=>b.onclick=e=>{e.preventDefault();b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');mult=+b.dataset.v;calc()});
+function calc(){const a=+ar.value,p=+pc.value;na.textContent=a;np.textContent=p;let t=a*800+p*45;if(mt.checked)t+=250+a*80;if(pj.checked)t+=600;t*=mult;tot.textContent=brl(t)}
+[ar,pc,mt,pj].forEach(el=>el.oninput=calc);calc();
+</script>
+</body>
+</html>

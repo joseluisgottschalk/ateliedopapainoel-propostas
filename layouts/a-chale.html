@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ateliê do Papai Noel · Proposta A — Chalé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f7f1e6;--paper:#fffdf8;--red:#9e1b1b;--red2:#7c1313;--green:#1f3d2b;--gold:#b88a3b;--ink:#2a211b;--muted:#7a6c60;--line:#e8dccb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.serif{font-family:Fraunces,Georgia,serif}
+.top{background:var(--green);color:#efe6d4;font-size:13px;text-align:center;padding:8px 12px}
+.top b{color:#f1cf8a}
+header.h{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.h .wrap{display:flex;align-items:center;gap:28px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo i{width:46px;height:46px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-style:normal;font-size:22px;box-shadow:inset 0 0 0 3px #fff,0 0 0 1px var(--red)}
+.logo span{font-family:Fraunces,serif;font-size:23px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-family:Inter;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+nav.m{display:flex;gap:22px;margin-left:auto;font-size:14.5px;font-weight:500}
+nav.m a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.m a:hover{border-color:var(--red)}
+.cartbtn{border:0;background:var(--red);color:#fff;border-radius:999px;padding:10px 18px;font:600 14px Inter;cursor:pointer;display:flex;gap:8px;align-items:center}
+.cartbtn em{font-style:normal;background:#fff;color:var(--red);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.hero{position:relative;min-height:600px;display:grid;align-items:end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,14,8,.78) 0%,rgba(25,14,8,.45) 42%,rgba(25,14,8,0) 70%)}
+.hero .wrap{position:relative;z-index:1;padding:80px 0 70px;color:#fff}
+.kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#f1cf8a;font-weight:600}
+.hero h1{font-family:Fraunces,serif;font-weight:400;font-size:clamp(40px,5.4vw,72px);line-height:1.02;margin:14px 0 16px;max-width:13ch}
+.hero h1 em{color:#f1cf8a}
+.hero p{max-width:46ch;font-size:18px;color:#f3e9dc;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:15px}
+.btn:hover{background:var(--red2)}
+.btn.o{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.g{background:var(--green)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:80px 0}
+.st{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}
+.st h2{font-family:Fraunces,serif;font-weight:400;font-size:42px;line-height:1.05;margin:6px 0 0}
+.st p{margin:0;color:var(--muted);max-width:52ch}
+.cats{display:grid;grid-template-columns:repeat(8,1fr);gap:18px;text-align:center}
+.cat{text-decoration:none;font-size:14px;font-weight:500}
+.cat span{display:block;aspect-ratio:1;border-radius:50%;overflow:hidden;margin-bottom:10px;box-shadow:0 0 0 3px var(--cream),0 0 0 5px var(--gold);transition:transform .25s}
+.cat:hover span{transform:translateY(-4px)}
+.cat img{width:100%;height:100%;object-fit:cover}
+.cat .txt{background:var(--green);color:#f1cf8a;display:grid;place-items:center;font-family:Fraunces;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.card{background:var(--paper);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/5;overflow:hidden;position:relative;background:#eee}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.05)}
+.badge{position:absolute;top:12px;left:12px;background:var(--paper);color:var(--red);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.badge.l{background:var(--green);color:#f1cf8a}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-family:Fraunces,serif;font-weight:400;font-size:19px;line-height:1.2;margin:0}
+.card .c{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.price{font-weight:600;font-size:18px;margin-top:auto}
+.price small{font-weight:400;color:var(--muted);font-size:13px}
+.add{margin-top:10px;border:0;border-radius:999px;background:var(--cream);color:var(--ink);font:600 14px Inter;padding:11px;cursor:pointer;transition:.2s}
+.add:hover{background:var(--red);color:#fff}
+.loc{background:var(--green);color:#efe6d4}
+.loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.loc .pics{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.loc .pics img{border-radius:16px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.loc .pics img:last-child{margin-top:60px}
+.loc h2{font-family:Fraunces,serif;font-weight:400;font-size:50px;line-height:1.02;margin:10px 0 18px;color:#fff}
+.loc ul{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}
+.loc li{display:flex;gap:12px}
+.loc li::before{content:"✦";color:#f1cf8a}
+.big{font-family:Fraunces,serif;font-size:56px;color:#f1cf8a;line-height:1}
+.big small{font-family:Inter;font-size:15px;color:#cdbfa7}
+.visit .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+.visit .ph{border-radius:24px;overflow:hidden;position:relative;aspect-ratio:5/4}
+.visit .ph img{width:100%;height:100%;object-fit:cover}
+.visit .ph img.b{position:absolute;right:20px;bottom:20px;width:34%;height:auto;aspect-ratio:3/4;border-radius:14px;border:5px solid var(--paper)}
+.info{display:grid;gap:18px;margin:26px 0}
+.info div{display:flex;gap:14px}
+.info b{display:block}
+.info span{color:var(--muted)}
+.ico{width:42px;height:42px;flex:none;border-radius:12px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-size:18px}
+.season{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.season a{position:relative;border-radius:22px;overflow:hidden;min-height:300px;display:flex;align-items:end;padding:30px;color:#fff;text-decoration:none}
+.season a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.season a::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0) 60%)}
+.season div{position:relative;z-index:1}
+.season h3{font-family:Fraunces,serif;font-weight:400;font-size:34px;margin:0}
+.season .pas{background:linear-gradient(135deg,#e9dcc0,#d9c59c)}
+.season .pas::after{display:none}
+.season .pas div{color:var(--ink)}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.ig img{aspect-ratio:1;object-fit:cover;border-radius:10px}
+footer{background:#1a120d;color:#cdbfa7;padding:60px 0 30px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-family:Fraunces;font-weight:400;font-size:18px;margin:0 0 12px}
+footer a{display:block;text-decoration:none;margin:6px 0}
+footer .end{grid-column:1/-1;border-top:1px solid #3a2d24;padding-top:20px;margin-top:20px;display:flex;justify-content:space-between}
+.wa{position:fixed;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:26px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:30}
+/* carrinho */
+.drawer{position:fixed;top:0;right:0;height:100%;width:400px;max-width:100%;background:var(--paper);z-index:50;transform:translateX(100%);transition:.3s;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.2)}
+.drawer.on{transform:none}
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:40;opacity:0;pointer-events:none;transition:.3s}
+.veil.on{opacity:1;pointer-events:auto}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.drawer h3{font-family:Fraunces;font-weight:400;font-size:24px;margin:0}
+.x{border:0;background:none;font-size:26px;cursor:pointer}
+.items{flex:1;overflow:auto;padding:12px 24px}
+.it{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.it img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.qty{display:flex;gap:6px;align-items:center}
+.qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer}
+.sum{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:12px}
+.sum .t{display:flex;justify-content:space-between;font-size:18px;font-weight:600}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+@media (max-width:900px){nav.m{display:none}.cats{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.loc .wrap,.visit .wrap,.season{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}footer .wrap{grid-template-columns:1fr 1fr}.st{flex-direction:column;align-items:start}}
+</style>
+</head>
+<body>
+<div class="top">🎄 <b>Natal 2026</b> · Retire grátis no nosso chalé em Nova Petrópolis · Entregamos para todo o Brasil</div>
+<header class="h"><div class="wrap">
+  <a class="logo" href="#"><i>✦</i><div><span>Ateliê do Papai Noel</span><small>Nova Petrópolis · Serra Gaúcha</small></div></a>
+  <nav class="m"><a href="#loja">Loja</a><a href="#cats">Categorias</a><a href="#locacao">Locação de árvores</a><a href="#pascoa">Páscoa</a><a href="#visite">Visite o chalé</a></nav>
+  <button class="cartbtn" onclick="openCart()">Sacola <em id="cc">0</em></button>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <img src="../img/cenario.jpg" alt="Sala decorada para o Natal com árvore, Papai Noel e sofá">
+  <div class="wrap">
+    <span class="kick">Decoração de Natal &amp; Páscoa</span>
+    <h1>Decorações para ficar <em>na memória</em></h1>
+    <p>Peças escolhidas a dedo, guirlandas feitas no ateliê e árvores completas para comprar ou alugar — direto da Serra Gaúcha para a sua casa.</p>
+    <div class="row"><a class="btn" href="#loja">Ver a loja</a><a class="btn o" href="#locacao">Alugar uma árvore</a></div>
+  </div>
+</section>
+
+<section id="cats"><div class="wrap">
+  <div class="st"><div><span class="kick" style="color:var(--red)">Navegue como no Instagram</span><h2>Categorias</h2></div><p>Os mesmos destaques que os clientes já conhecem do perfil viram as categorias da loja.</p></div>
+  <div class="cats">
+    <a class="cat" href="#loja"><span><img src="../img/arvore-locacao-m.jpg" alt=""></span>Árvores 2026</a>
+    <a class="cat" href="#loja"><span><img src="../img/guirlanda-m.jpg" alt=""></span>Guirlandas</a>
+    <a class="cat" href="#loja"><span><img src="../img/laco-ursinho-m.jpg" alt=""></span>Laços de porta</a>
+    <a class="cat" href="#loja"><span><img src="../img/quebra-nozes-m.jpg" alt=""></span>Quebra-nozes</a>
+    <a class="cat" href="#loja"><span><img src="../img/elfos-m.jpg" alt=""></span>Personagens</a>
+    <a class="cat" href="#loja"><span><img src="../img/renas-m.jpg" alt=""></span>Marrom &amp; Farmhouse</a>
+    <a class="cat" href="#pascoa"><span class="txt">🐰</span>Páscoa</a>
+    <a class="cat" href="#loja"><span class="txt">R$</span>Baratinhos</a>
+  </div>
+</div></section>
+
+<section id="loja" style="padding-top:20px"><div class="wrap">
+  <div class="st"><div><span class="kick" style="color:var(--red)">Loja virtual</span><h2>Os mais queridos do Natal</h2></div><a class="btn g" href="#">Ver todos os produtos</a></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="loc" id="locacao"><div class="wrap">
+  <div class="pics"><img src="../img/arvore-locacao-2-m.jpg" alt="Árvore decorada em vermelho"><img src="../img/arvore-locacao-m.jpg" alt="Ambiente natalino com árvore"></div>
+  <div>
+    <span class="kick">Locação de árvores de Natal</span>
+    <h2>A árvore pronta, sem caixas para guardar.</h2>
+    <ul><li>Árvore completa e decorada, entregue e montada</li><li>Ideal para casas, lojas, recepções e eventos</li><li>Recolhemos depois das festas — você não armazena nada</li><li>Também à venda, sob consulta</li></ul>
+    <div class="big">R$ 800 <small>/ temporada · árvore completa</small></div>
+    <div class="row" style="margin-top:26px"><a class="btn" href="#">Reservar a minha</a><a class="btn o" href="#">Cenários para empresas</a></div>
+  </div>
+</div></section>
+
+<section id="pascoa"><div class="wrap">
+  <div class="st"><div><span class="kick" style="color:var(--red)">O ano todo</span><h2>Duas estações de encanto</h2></div><p>A loja muda de vitrine sozinha: Natal de setembro a dezembro, Páscoa de fevereiro a abril.</p></div>
+  <div class="season">
+    <a href="#loja"><img src="../img/elfos.jpg" alt="" style="object-position:50% 8%"><div><span class="kick">Agora</span><h3>Coleção Natal 2026</h3></div></a>
+    <a href="#" class="pas"><div><span class="kick" style="color:var(--red)">Em breve</span><h3>Páscoa 2027</h3><p style="margin:6px 0 0">Coelhos, ninhos e mesas de Páscoa. Avise-me quando chegar →</p></div></a>
+  </div>
+</div></section>
+
+<section class="visit" id="visite" style="background:var(--paper)"><div class="wrap">
+  <div class="ph"><img src="../img/quebra-nozes.jpg" alt="Quebra-nozes na loja"><img class="b" src="../img/porta-rustica-m.jpg" alt="Porta rústica do chalé"></div>
+  <div>
+    <span class="kick" style="color:var(--red)">Loja física</span>
+    <h2 class="serif" style="font-weight:400;font-size:44px;line-height:1.05;margin:8px 0 0">Visite o nosso chalé na Serra</h2>
+    <div class="info">
+      <div><span class="ico">📍</span><p style="margin:0"><b>RS 235, km 19, nº 1225</b><span>Linha Araripe · Nova Petrópolis/RS</span></p></div>
+      <div><span class="ico">🕰️</span><p style="margin:0"><b>Horário de funcionamento</b><span>[a confirmar com a loja]</span></p></div>
+      <div><span class="ico">💬</span><p style="margin:0"><b>(54) 99188-8307</b><span>Atendimento pelo WhatsApp</span></p></div>
+    </div>
+    <div class="row"><a class="btn" href="#">Como chegar</a><a class="btn o" href="#" style="color:var(--ink)">Chamar no WhatsApp</a></div>
+  </div>
+</div></section>
+
+<section style="padding:60px 0"><div class="wrap">
+  <div class="st"><div><span class="kick" style="color:var(--red)">@ateliedopapainoel</span><h2>No Instagram</h2></div><a class="btn g" href="#">Seguir</a></div>
+  <div class="ig"><img src="../img/laco-porta-m.jpg" alt=""><img src="../img/renas-arvore-m.jpg" alt=""><img src="../img/placa-feliz-natal-m.jpg" alt=""><img src="../img/mini-arvore-m.jpg" alt=""><img src="../img/guirlanda-m.jpg" alt=""><img src="../img/cenario-m.jpg" alt=""></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><h4>Ateliê do Papai Noel</h4><p>Decorações de Natal e Páscoa, locação de árvores, ambientações e decor farmhouse. Nova Petrópolis — Serra Gaúcha.</p></div>
+  <div><h4>Loja</h4><a href="#">Natal</a><a href="#">Páscoa</a><a href="#">Baratinhos</a><a href="#">Locação</a></div>
+  <div><h4>Ajuda</h4><a href="#">Entregas e retirada</a><a href="#">Trocas</a><a href="#">Pagamento (Pix e cartão)</a><a href="#">Área do cliente</a></div>
+  <div><h4>Contato</h4><a href="#">WhatsApp</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Pinterest</a></div>
+  <div class="end"><span>© 2026 Ateliê do Papai Noel</span><span>Proposta A · Chalé</span></div>
+</div></footer>
+
+<a class="wa" href="#" title="WhatsApp">💬</a>
+<div class="veil" id="veil" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer"><header><h3>Sua sacola</h3><button class="x" onclick="closeCart()">×</button></header><div class="items" id="items"></div><div class="sum"><div class="t"><span>Total</span><span id="tot">R$ 0,00</span></div><button class="btn" style="justify-content:center">Finalizar compra</button><small style="color:var(--muted);text-align:center">Pix com 5% off · até 6x sem juros · retire no chalé</small></div></aside>
+
+<script>
+const P=[
+ {id:1,n:'Árvore completa decorada',c:'Árvores · locação',p:800,i:'arvore-locacao-2',b:'Locação',l:1,u:'/ temporada'},
+ {id:2,n:'Quebra-nozes clássico',c:'Quebra-nozes',p:120,i:'quebra-nozes',b:'Mais vendido'},
+ {id:3,n:'Guirlanda clássica 90 cm',c:'Guirlandas',p:389,i:'guirlanda',b:'Feita no ateliê'},
+ {id:4,n:'Laço de porta com ursinho',c:'Laços de porta',p:149,i:'laco-ursinho'},
+ {id:5,n:'Laço longo xadrez',c:'Laços de porta',p:179,i:'laco-porta'},
+ {id:6,n:'Placa Feliz Natal com casinha iluminada',c:'Enfeites',p:139,i:'placa-feliz-natal',b:'Novo'},
+ {id:7,n:'Dupla de duendes',c:'Personagens',p:259,i:'elfos'},
+ {id:8,n:'Rena de sisal com cachecol',c:'Marrom & Farmhouse',p:189,i:'renas'}];
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+document.getElementById('grid').innerHTML=P.map(x=>`<article class="card"><div class="ph"><img src="../img/${x.i}-m.jpg" alt="${x.n}" loading="lazy">${x.b?`<span class="badge ${x.l?'l':''}">${x.b}</span>`:''}</div><div class="bd"><span class="c">${x.c}</span><h3>${x.n}</h3><div class="price">${brl(x.p)} <small>${x.u||'ou 3x sem juros'}</small></div><button class="add" onclick="add(${x.id})">${x.l?'Reservar':'Adicionar à sacola'}</button></div></article>`).join('');
+const cart={};
+function add(id){cart[id]=(cart[id]||0)+1;render();openCart()}
+function chg(id,d){cart[id]+=d;if(cart[id]<=0)delete cart[id];render()}
+function render(){const ks=Object.keys(cart);let t=0,q=0;document.getElementById('items').innerHTML=ks.length?ks.map(k=>{const x=P.find(p=>p.id==k);t+=x.p*cart[k];q+=cart[k];return `<div class="it"><img src="../img/${x.i}-m.jpg" alt=""><div><b>${x.n}</b><br>${brl(x.p)}</div><div class="qty"><button onclick="chg(${k},-1)">−</button>${cart[k]}<button onclick="chg(${k},1)">+</button></div></div>`}).join(''):'<p class="empty">Sua sacola está vazia.</p>';document.getElementById('tot').textContent=brl(t);document.getElementById('cc').textContent=q}
+function openCart(){drawer.classList.add('on');veil.classList.add('on')}
+function closeCart(){drawer.classList.remove('on');veil.classList.remove('on')}
+render();
+</script>
+</body>
+</html>

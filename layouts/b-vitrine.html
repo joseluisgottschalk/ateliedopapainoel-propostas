@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ateliê do Papai Noel · Proposta B — Vitrine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c8102e;--red2:#a00c24;--ink:#161616;--muted:#6b6b6b;--line:#ececec;--soft:#f6f4f2;--green:#14532d}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 'DM Sans',system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1320px,100% - 40px);margin-inline:auto}
+.pf{font-family:'Playfair Display',serif}
+.ann{background:var(--red);color:#fff;font-size:13.5px;font-weight:500}
+.ann .wrap{display:flex;justify-content:center;gap:28px;padding:9px 0}
+.ann b{background:rgba(255,255,255,.18);padding:2px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
+.hd{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:20}
+.hd .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;height:76px}
+.logo{font-family:'Playfair Display',serif;font-size:25px;font-weight:600;letter-spacing:-.01em;line-height:1}
+.logo span{color:var(--red);font-style:italic}
+.search{display:flex;background:var(--soft);border-radius:12px;padding:0 16px;height:46px;align-items:center;gap:10px;max-width:560px;width:100%;justify-self:center}
+.search input{border:0;background:none;outline:0;font:15px 'DM Sans';flex:1}
+.acts{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:500}
+.acts button{border:0;background:var(--ink);color:#fff;border-radius:12px;height:46px;padding:0 18px;font:600 14px 'DM Sans';cursor:pointer;display:flex;gap:8px;align-items:center}
+.acts em{font-style:normal;background:var(--red);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.mn{border-bottom:1px solid var(--line)}
+.mn .wrap{display:flex;gap:30px;height:50px;align-items:center;font-weight:500;font-size:14.5px}
+.mn a:hover,.mn a.on{color:var(--red)}
+.mn .sale{color:var(--red);font-weight:700;margin-left:auto}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr;gap:16px;padding:24px 0}
+.tile{position:relative;border-radius:20px;overflow:hidden;min-height:250px;display:flex;align-items:end;padding:30px;color:#fff}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(20deg,rgba(0,0,0,.62),rgba(0,0,0,0) 62%)}
+.tile>div{position:relative;z-index:1}
+.tile.big{grid-row:1/3;min-height:540px}
+.tile h1{font-family:'Playfair Display',serif;font-size:56px;line-height:1.02;margin:8px 0 14px;max-width:12ch}
+.tile h2{font-family:'Playfair Display',serif;font-size:30px;line-height:1.1;margin:6px 0 10px}
+.tag{display:inline-block;background:#fff;color:var(--red);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+.btn{display:inline-flex;gap:8px;align-items:center;background:#fff;color:var(--ink);padding:13px 22px;border-radius:12px;font-weight:700;font-size:14.5px;border:0;cursor:pointer}
+.btn.r{background:var(--red);color:#fff}
+.btn.r:hover{background:var(--red2)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:10px 0 40px}
+.trust div{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:16px;padding:18px 20px}
+.trust i{font-style:normal;font-size:24px}
+.trust b{display:block;font-size:15px}
+.trust span{color:var(--muted);font-size:13.5px}
+.shop{display:grid;grid-template-columns:240px 1fr;gap:36px;padding:30px 0 60px}
+.side h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.side label{display:flex;justify-content:space-between;gap:8px;padding:7px 0;cursor:pointer;font-size:14.5px}
+.side label span{color:var(--muted);font-size:13px}
+.side .blk{padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.side input[type=range]{width:100%;accent-color:var(--red)}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.bar h2{font-family:'Playfair Display',serif;font-size:34px;margin:0}
+.bar select{font:14px 'DM Sans';padding:9px 12px;border-radius:10px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{position:relative;cursor:pointer}
+.card .ph{aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--soft);position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.06)}
+.card .qa{position:absolute;left:12px;right:12px;bottom:12px;opacity:0;transform:translateY(8px);transition:.25s}
+.card:hover .qa{opacity:1;transform:none}
+.qa button{width:100%;border:0;border-radius:12px;background:#fff;padding:12px;font:700 14px 'DM Sans';cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.qa button:hover{background:var(--red);color:#fff}
+.flag{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:6px}
+.flag.g{background:var(--green)}
+.card h4{margin:12px 0 2px;font-size:16px;font-weight:500}
+.card .pr{font-weight:700;font-size:17px}
+.card .pr s{color:var(--muted);font-weight:400;font-size:14px;margin-left:6px}
+.card .pix{font-size:13px;color:var(--green);font-weight:500}
+.look{background:var(--soft);padding:70px 0}
+.look .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:center}
+.lk{position:relative;border-radius:22px;overflow:hidden}
+.dot{position:absolute;width:30px;height:30px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 6px rgba(255,255,255,.35);cursor:pointer;font-weight:700;color:var(--red);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(255,255,255,0)}}
+.pop{position:absolute;background:#fff;border-radius:14px;padding:12px;display:none;gap:10px;align-items:center;width:240px;box-shadow:0 10px 30px rgba(0,0,0,.2);font-size:14px}
+.pop.on{display:flex}
+.pop img{width:56px;height:56px;border-radius:10px;object-fit:cover}
+.look h2{font-family:'Playfair Display',serif;font-size:46px;line-height:1.05;margin:10px 0 16px}
+.look ol{padding-left:20px;color:var(--muted);display:grid;gap:8px}
+.k{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:700}
+.nl{padding:70px 0}
+.nl .wrap{background:var(--green);color:#fff;border-radius:24px;padding:50px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.nl h2{font-family:'Playfair Display',serif;font-size:38px;margin:0 0 8px}
+.nl form{display:flex;gap:10px}
+.nl input{flex:1;border:0;border-radius:12px;padding:0 16px;height:50px;font:15px 'DM Sans'}
+footer{border-top:1px solid var(--line);padding:50px 0 30px;font-size:14px;color:var(--muted)}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:var(--ink);margin:0 0 10px}
+footer a{display:block;margin:5px 0}
+.pay{display:flex;gap:8px;margin-top:14px}
+.pay span{border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700;color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:14px 22px;border-radius:12px;transition:.3s;z-index:60;font-weight:500}
+.toast.on{transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;place-items:center;z-index:70;padding:20px}
+.modal.on{display:grid}
+.mbox{background:#fff;border-radius:22px;max-width:880px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;position:relative}
+.mbox img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.mbox .bd{padding:34px;display:flex;flex-direction:column;gap:12px}
+.mbox h3{font-family:'Playfair Display',serif;font-size:30px;margin:0;line-height:1.1}
+.mbox .x{position:absolute;top:12px;right:14px;border:0;background:#fff;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}
+.ship{display:flex;gap:8px}
+.ship input{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:14px 'DM Sans'}
+@media (max-width:900px){.hero,.shop,.look .wrap,.nl .wrap,.mbox{grid-template-columns:1fr}.tile.big{grid-row:auto;min-height:420px}.grid{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:1fr 1fr}.side{display:none}.search,.mn{display:none}.hd .wrap{grid-template-columns:1fr auto}.acts a{display:none}.ann span:not(:first-child){display:none}.logo{font-size:21px;white-space:nowrap}.tile h1{font-size:38px}footer .wrap{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="ann"><div class="wrap"><span>🎁 Faltam <b id="cd">--</b> para o Natal</span><span>Pix com 5% de desconto</span><span>Frete grátis na Serra Gaúcha acima de R$ 299</span></div></div>
+<header class="hd"><div class="wrap">
+  <a class="logo" href="#">Ateliê do <span>Papai Noel</span></a>
+  <label class="search">🔍<input placeholder="Buscar guirlandas, quebra-nozes, árvores…" id="q" oninput="draw()"></label>
+  <div class="acts"><a href="#">Entrar</a><a href="#">♡ Favoritos</a><button onclick="toast('Sacola: '+count()+' item(ns)')">Sacola <em id="cc">0</em></button></div>
+</div></header>
+<nav class="mn"><div class="wrap"><a class="on" href="#">Natal 2026</a><a href="#">Árvores</a><a href="#">Guirlandas &amp; Laços</a><a href="#">Quebra-nozes</a><a href="#">Personagens</a><a href="#">Farmhouse</a><a href="#">Páscoa</a><a href="#">Locação</a><a class="sale" href="#">Baratinhos %</a></div></nav>
+
+<div class="wrap">
+  <div class="hero">
+    <a class="tile big" href="#shop"><img src="../img/elfos.jpg" alt="Duendes e bonecos de neve" style="object-position:50% 5%"><div><span class="tag">Coleção Natal 2026</span><h1>O Natal começa pela porta de casa</h1><span class="btn r">Comprar agora →</span></div></a>
+    <a class="tile" href="#shop"><img src="../img/guirlanda.jpg" alt="Guirlanda" style="object-position:50% 30%"><div><span class="tag">Feitas no ateliê</span><h2>Guirlandas &amp; laços</h2></div></a>
+    <a class="tile" href="#shop"><img src="../img/arvore-locacao-2.jpg" alt="Árvore decorada" style="object-position:50% 30%"><div><span class="tag">R$ 800 / temporada</span><h2>Alugue a árvore pronta</h2></div></a>
+  </div>
+  <div class="trust">
+    <div><i>⚡</i><p style="margin:0"><b>Pix com 5% off</b><span>Aprovação na hora</span></p></div>
+    <div><i>💳</i><p style="margin:0"><b>Até 6x sem juros</b><span>Em todos os cartões</span></p></div>
+    <div><i>🏡</i><p style="margin:0"><b>Retire no chalé</b><span>Nova Petrópolis · grátis</span></p></div>
+    <div><i>📦</i><p style="margin:0"><b>Embalagem reforçada</b><span>Envio para todo o Brasil</span></p></div>
+  </div>
+</div>
+
+<div class="wrap shop" id="shop">
+  <aside class="side">
+    <div class="blk"><h3>Categoria</h3><div id="fc"></div></div>
+    <div class="blk"><h3>Preço até <b id="pv">R$ 900</b></h3><input type="range" min="100" max="900" step="10" value="900" id="pr" oninput="pv.textContent=brl(+this.value);draw()"></div>
+    <div class="blk"><h3>Estilo</h3><label><span style="color:inherit">Clássico vermelho</span><span>6</span></label><label><span style="color:inherit">Marrom &amp; natural</span><span>2</span></label><label><span style="color:inherit">Xadrez farmhouse</span><span>3</span></label></div>
+  </aside>
+  <div>
+    <div class="bar"><h2>Natal 2026 <small id="n" style="font:400 15px 'DM Sans';color:var(--muted)"></small></h2><select id="so" onchange="draw()"><option value="">Mais vendidos</option><option value="a">Menor preço</option><option value="d">Maior preço</option></select></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</div>
+
+<section class="look"><div class="wrap">
+  <div class="lk" id="lk"><img src="../img/cenario.jpg" alt="Sala decorada para o Natal">
+    <button class="dot" style="left:14%;top:38%" onclick="pop(event,0)">+</button>
+    <button class="dot" style="left:83%;top:5%" onclick="pop(event,2)">+</button>
+    <div class="pop" id="pop"></div>
+  </div>
+  <div><span class="k">Compre o ambiente</span><h2>Monte a sala que você viu no Instagram</h2><p style="color:var(--muted)">Toque nos pontos da foto para ver cada peça. O ateliê transforma cada post em uma vitrine que vende.</p><ol><li>Escolha o cenário que mais gostou</li><li>Adicione as peças com um toque</li><li>Receba em casa ou retire no chalé</li></ol><a class="btn r" href="#shop" style="margin-top:10px">Ver todas as peças</a></div>
+</div></section>
+
+<section class="nl"><div class="wrap">
+  <div><h2>A Páscoa vem aí 🐰</h2><p style="margin:0;opacity:.85">Cadastre-se e receba a coleção de Páscoa 2027 em primeira mão, com cupom de 10%.</p></div>
+  <form onsubmit="event.preventDefault();toast('Cadastro de demonstração — nada foi enviado')"><input placeholder="Seu WhatsApp ou e-mail"><button class="btn r">Quero</button></form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b class="logo" style="color:var(--ink)">Ateliê do <span>Papai Noel</span></b><p>RS 235, km 19, nº 1225 · Linha Araripe<br>Nova Petrópolis/RS · (54) 99188-8307</p><div class="pay"><span>PIX</span><span>VISA</span><span>MASTER</span><span>ELO</span><span>BOLETO</span></div></div>
+  <div><h4>Comprar</h4><a href="#">Natal</a><a href="#">Páscoa</a><a href="#">Locação</a><a href="#">Baratinhos</a></div>
+  <div><h4>Atendimento</h4><a href="#">Entregas</a><a href="#">Trocas e devoluções</a><a href="#">Meus pedidos</a><a href="#">WhatsApp</a></div>
+  <div><h4>Siga</h4><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Pinterest</a></div>
+</div><div class="wrap" style="display:block;margin-top:30px">© 2026 Ateliê do Papai Noel · Proposta B · Vitrine</div></footer>
+
+<div class="modal" id="mo" onclick="if(event.target===this)this.classList.remove('on')"><div class="mbox" id="mb"></div></div>
+<div class="toast" id="tt"></div>
+<script>
+const P=[
+ {id:1,n:'Árvore completa decorada (locação)',c:'Árvores',p:800,i:'arvore-locacao-2',f:'Locação',v:9},
+ {id:2,n:'Quebra-nozes clássico',c:'Quebra-nozes',p:120,i:'quebra-nozes',f:'Mais vendido',v:8},
+ {id:3,n:'Guirlanda clássica 90 cm',c:'Guirlandas & Laços',p:389,i:'guirlanda',v:7},
+ {id:4,n:'Laço de porta com ursinho',c:'Guirlandas & Laços',p:149,o:179,i:'laco-ursinho',f:'-17%',v:6},
+ {id:5,n:'Laço longo xadrez',c:'Guirlandas & Laços',p:179,i:'laco-porta',v:5},
+ {id:6,n:'Placa Feliz Natal iluminada',c:'Enfeites',p:139,i:'placa-feliz-natal',f:'Novo',v:4},
+ {id:7,n:'Dupla de duendes',c:'Personagens',p:259,i:'elfos',v:6},
+ {id:8,n:'Rena de sisal com cachecol',c:'Farmhouse',p:189,i:'renas',v:5},
+ {id:9,n:'Mini árvore nevada decorada',c:'Árvores',p:219,i:'mini-arvore',v:3}];
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const cats=[...new Set(P.map(p=>p.c))];const sel=new Set();
+fc.innerHTML=cats.map(c=>`<label><span style="color:inherit"><input type="checkbox" onchange="this.checked?sel.add('${c}'):sel.delete('${c}');draw()"> ${c}</span><span>${P.filter(p=>p.c==c).length}</span></label>`).join('');
+function draw(){let L=P.filter(p=>(!sel.size||sel.has(p.c))&&p.p<=+pr.value&&p.n.toLowerCase().includes(q.value.toLowerCase()));
+ if(so.value=='a')L.sort((a,b)=>a.p-b.p);else if(so.value=='d')L.sort((a,b)=>b.p-a.p);else L.sort((a,b)=>b.v-a.v);
+ n.textContent=`· ${L.length} produtos`;
+ grid.innerHTML=L.map(x=>`<article class="card" onclick="open1(${x.id})"><div class="ph"><img src="../img/${x.i}-m.jpg" alt="${x.n}" loading="lazy">${x.f?`<span class="flag ${x.f=='Locação'?'g':''}">${x.f}</span>`:''}<div class="qa"><button onclick="event.stopPropagation();add(${x.id})">+ Adicionar</button></div></div><h4>${x.n}</h4><div class="pr">${brl(x.p)}${x.o?`<s>${brl(x.o)}</s>`:''}</div><div class="pix">${brl(x.p*.95)} no Pix</div></article>`).join('')||'<p>Nenhum produto com esses filtros.</p>'}
+const cart={};function add(id){cart[id]=(cart[id]||0)+1;cc.textContent=count();toast('Adicionado à sacola ✓')}
+function count(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function toast(t){tt.textContent=t;tt.classList.add('on');clearTimeout(window._t);window._t=setTimeout(()=>tt.classList.remove('on'),1800)}
+function open1(id){const x=P.find(p=>p.id==id);mb.innerHTML=`<button class="x" onclick="mo.classList.remove('on')">×</button><img src="../img/${x.i}.jpg" alt=""><div class="bd"><span class="k">${x.c}</span><h3>${x.n}</h3><div class="pr" style="font-size:26px;font-weight:700">${brl(x.p)}</div><div style="color:var(--green);font-weight:500">${brl(x.p*.95)} no Pix · ou 6x de ${brl(x.p/6)}</div><p style="color:var(--muted);margin:0">Peça selecionada pelo Ateliê do Papai Noel, Nova Petrópolis. Enviamos com embalagem reforçada ou você retira no chalé.</p><div class="ship"><input placeholder="Calcular frete: CEP"><button class="btn" style="background:var(--soft)">OK</button></div><button class="btn r" style="justify-content:center" onclick="add(${x.id});mo.classList.remove('on')">Adicionar à sacola</button></div>`;mo.classList.add('on')}
+const H=[{n:'Árvore completa decorada',p:800,i:'arvore-locacao-2',id:1},{n:'Laço de porta com ursinho',p:149,i:'laco-ursinho',id:4},{n:'Guirlanda clássica 90 cm',p:389,i:'guirlanda',id:3}];
+function pop(e,k){e.stopPropagation();const d=e.currentTarget,h=H[k];const el=document.getElementById('pop');el.innerHTML=`<img src="../img/${h.i}-m.jpg" alt=""><div><b>${h.n}</b><br>${brl(h.p)}<br><a href="#" style="color:var(--red);font-weight:700" onclick="event.preventDefault();add(${h.id})">+ Adicionar</a></div>`;el.style.left=Math.min(parseFloat(d.style.left),60)+'%';el.style.top=(parseFloat(d.style.top)+8)+'%';el.classList.add('on')}
+document.addEventListener('click',()=>document.getElementById('pop').classList.remove('on'));
+function tick(){const n=new Date();let x=new Date(n.getFullYear(),11,25);if(n>x)x=new Date(n.getFullYear()+1,11,25);const d=Math.ceil((x-n)/864e5);cd.textContent=d+(d==1?' dia':' dias')}
+tick();draw();
+</script>
+</body>
+</html>
